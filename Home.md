@@ -1,10 +1,10 @@
 Welcome to the Goodman Spectroscopic Tool wiki!
 
 ## Contents:
-[Development Notes](https://github.com/simontorres/goodman/wiki/Development-Notes)
+[Development Notes](https://github.com/simontorres/goodman/wiki/Development-Notes): Notes on how to create html documentation from docstrings including instalation of dependencies.
   
-[Dealing With Requirements](https://github.com/simontorres/goodman/wiki/Dealing-with-requirements)
+[Dealing With Requirements](https://github.com/simontorres/goodman/wiki/Dealing-with-requirements): How to create a `requirements.txt` file that will help users to install dependencies.
   
-[Reference Comparison Lamps Library](https://github.com/simontorres/goodman/wiki/Reference-Comparison-Lamps-Library)
+[Reference Comparison Lamps Library](https://github.com/simontorres/goodman/wiki/Reference-Comparison-Lamps-Library): Status of the Reference Comparison Lamps Library. A collection of wavelength-calibrated lamps used for visual reference in the interactive wavelength calibration mode.
  
-[Notes from Metting 2016-12-21](https://github.com/simontorres/goodman/wiki/Notes-from-meeting---2016.12.21)
+[Notes from Metting 2016-12-21](https://github.com/simontorres/goodman/wiki/Notes-from-meeting---2016.12.21): Meeting with the Observatory's Director in order to evaluate the progress and define new strategies and goals.
