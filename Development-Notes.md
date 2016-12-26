@@ -45,7 +45,7 @@ def some_function(name, state):
         KeyError: Some other description
 ```
 
-Everyone agrees that Google style is easier to read. Sphinx's style
+Everyone in our team agrees that Google style is easier to read. Sphinx's style
 produces better formatted output and gives you more control on
 formatting.
 
@@ -198,7 +198,7 @@ Markdown.
 1. Install recommonmark
     ```shell
     $ sudo pip2.7 install recommonmark
-    `
+    ```
 2. Edit Sphinx's `conf.py` and add the following lines.
     ```python
     from recommonmark.parser import CommonMarkParser
@@ -217,7 +217,7 @@ Markdown.
 
 So it will look like this:
 
-    ```text
+    ```
     Welcome to Goodman Spectroscopic Tools's documentation!
     ===========================================================
 
