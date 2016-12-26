@@ -249,7 +249,7 @@ And you can use it with:
     ```shell
     $ pandoc --from=markdown --to=rst --output=README.rst README.md 
     ```
-
+Converting Markdown to .rst worked better for me. Also I would recommend some editing since you don't want all the README information to go to the web page, such as the link to the page itself for instance.
 ### Final Thoughts
 
 These tools are highly customizable so expect some troubles setting this 
