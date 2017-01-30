@@ -189,6 +189,13 @@ work with the `master` branch or any of the code branches.
 is where you run `sphinx-quickstart`. After this it will contain a file
 named `Makefile` and two folders `source` and `build`
 
+3. Modify `Makefile` to build the documentation in a different location. Open
+the file using your favourite editor and change the **BUILDDIR** variable to:
+
+```text
+BUILDDIR      = /user/simon/documentation/soar/goodman
+```
+
 ### How to include Markdown README to index
 
 Although I will recomend to write an .rst file instead, I will include the
