@@ -251,7 +251,7 @@ Markdown.
     .. include:: README.md
     ```
 
-So it will look like this:
+    So it will look like this:
 
     ```
     Welcome to Goodman Spectroscopic Tools's documentation!
@@ -273,7 +273,22 @@ So it will look like this:
     ```
 
 5. Use `make html` in your documentation's root folder (where the Makefile is located)
+    ```shell
+    ~/development/soar/goodman/docs$ make html
+    ```
+6. The new html documentation will be located at `~/documentation/soar/goodman/html`. You need to move all its content to the parent directory i.e. `~/documentation/soar/goodman`
 
+    ```shell
+    $ cp -vr ~/documentation/soar/goodman/html/* ~/documentation/soar/goodman
+    ```
+
+6. Finally in add commit and push
+    ```shell
+    $ git add *
+    $ git commit -m "updating html documentation"
+    $ git push
+    ```
+    Then you can see the page in https://simontorres.github.io/goodman/
 But you can also convert your Markdown README to .rst using `pandoc`.
     
     ```shell
