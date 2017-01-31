@@ -135,8 +135,12 @@ following answers to your needs. (some parts were omitted)
    ```shell
    $ sphinx-apidoc -f -o docs/source projectdir
    ```
+   Or as I did from the home directory:
+   ```shell
+   $ sphinx-apidoc -f -o ~/development/soar/goodman/docs/source ~/development/soar/goodman
+   ```
 
-6. Make your documentation. There are more options for the output.
+6. Make your documentation. Go to `~/development/soar/goodman/docs` and run the command below. There are more options for the output.
    ```shell
    $ make html
    ```
@@ -168,7 +172,7 @@ The code development directory is in `~/development/soar/goodman` and
 the documentation is in `~/documentation/soar/goodman`. The git
 repository is basically the same with the only difference being that in 
 the documentation folder I checkout `gh-pages` and in development I 
-work with the `master` branch or any of the code branches.
+work with the `master` branch or any of the project's branch.
  
 ### Procedure
 1. Create directories and clone from github
@@ -192,9 +196,34 @@ named `Makefile` and two folders `source` and `build`
 3. Modify `Makefile` to build the documentation in a different location. Open
 the file using your favourite editor and change the **BUILDDIR** variable to:
 
-```text
-BUILDDIR      = /user/simon/documentation/soar/goodman
-```
+    ```text
+    BUILDDIR      = /HOME/USER/documentation/soar/goodman
+    ```
+    It should look like this: (Note that I change the home directory for security reasons, change `/HOME/USER` by
+    whatever matches your system)
+    ```
+    # Minimal makefile for Sphinx documentation
+    #
+    
+    # You can set these variables from the command line.
+    SPHINXOPTS    =
+    SPHINXBUILD   = sphinx-build
+    SPHINXPROJ    = GoodmanPipelines
+    SOURCEDIR     = source
+    BUILDDIR      = /HOME/USER/documentation/soar/goodman
+
+    # Put it first so that "make" without argument is like "make help".
+    help:
+            @$(SPHINXBUILD) -M help "$(SOURCEDIR)" "$(BUILDDIR)" $(SPHINXOPTS) $(O)
+    
+    .PHONY: help Makefile
+    
+    # Catch-all target: route all unknown targets to Sphinx using the new
+    # "make mode" option.  $(O) is meant as a shortcut for $(SPHINXOPTS).
+    %: Makefile
+            @$(SPHINXBUILD) -M $@ "$(SOURCEDIR)" "$(BUILDDIR)" $(SPHINXOPTS) $(O)
+    
+    ```
 
 ### How to include Markdown README to index
 
