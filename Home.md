@@ -7,4 +7,6 @@ Welcome to the Goodman Spectroscopic Tool wiki!
   
 [Reference Comparison Lamps Library](https://github.com/simontorres/goodman/wiki/Reference-Comparison-Lamps-Library): Status of the Reference Comparison Lamps Library. A collection of wavelength-calibrated lamps used for visual reference in the interactive wavelength calibration mode.
  
+[Installing on Ubuntu 16.04](https://github.com/simontorres/goodman/wiki/Ubuntu-16.04-Installation-Experience): Instructions to install the goodman pipelin on a brand new Ubuntu installation.
+
 [Notes from Metting 2016-12-21](https://github.com/simontorres/goodman/wiki/Notes-from-meeting---2016.12.21): Meeting with the Observatory's Director in order to evaluate the progress and define new strategies and goals.
