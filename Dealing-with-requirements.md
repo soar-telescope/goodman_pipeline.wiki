@@ -1,5 +1,8 @@
 # How to create 'requirements.txt
 
+```diff
+- DO THIS ALWAYS BEFORE A RELEASE
+```
 'requirements.txt'  is necessary to facilitate to the users set up the system to get Python Code working. It is basically a list of libraries with their respective version numbers.
  
 We came across a solution to do this automatically which is:
