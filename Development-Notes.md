@@ -43,6 +43,7 @@ def some_function(name, state):
     Raises:
         AttributeError: Some description
         KeyError: Some other description
+    
     """
 ```
 
