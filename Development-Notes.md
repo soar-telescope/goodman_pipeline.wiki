@@ -43,6 +43,7 @@ def some_function(name, state):
     Raises:
         AttributeError: Some description
         KeyError: Some other description
+    """
 ```
 
 Everyone in our team agrees that Google style is easier to read. Sphinx's style
