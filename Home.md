@@ -1,6 +1,8 @@
 Welcome to the Goodman Spectroscopic Tool wiki!
 
 ## Contents:
+[Software Versioning](https://github.com/simontorres/goodman/wiki/Software-Versioning:-Proposal): Proposition on how to number versions of the pipeline.
+
 [Development Notes](https://github.com/simontorres/goodman/wiki/Development-Notes): Notes on how to create html documentation from docstrings including instalation of dependencies.
   
 [Dealing With Requirements](https://github.com/simontorres/goodman/wiki/Dealing-with-requirements): How to create a `requirements.txt` file that will help users to install dependencies.
@@ -12,3 +14,4 @@ Welcome to the Goodman Spectroscopic Tool wiki!
 [Installing on Centos 7](https://github.com/simontorres/goodman/wiki/Centos-7-Installation): Instructions to install the goodman pipeline on a brand new Centos 7 installation.
 
 [Notes from Metting 2016-12-21](https://github.com/simontorres/goodman/wiki/Notes-from-meeting---2016.12.21): Meeting with the Observatory's Director in order to evaluate the progress and define new strategies and goals.
+
