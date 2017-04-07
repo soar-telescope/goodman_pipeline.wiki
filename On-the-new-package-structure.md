@@ -30,7 +30,6 @@ I have created a new branch **development** and I have started to move things to
   * Created `__init__.py` inside `goodman_tools`
 5. Created inside `bin` a executable called `redspec`
 
-## Important to note that the pipeline works the same inside PyCharm but it does not outside (i.e. Terminal)
 
 ```shell
 [user@server goodman]$ pwd
