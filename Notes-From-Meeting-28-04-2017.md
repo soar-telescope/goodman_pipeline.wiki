@@ -6,6 +6,8 @@ We classified the task as **Critical** and **Non-Critical**, but first I will pr
 
 # Overview of current situation
 
+We have decided to validate the complete process before continue any further development. 
+
 The evolution of the pipeline has been positive and so far it does (in no particular order):
 
 * CCD Reduction for Imaging
