@@ -13,5 +13,6 @@ Welcome to the Goodman Spectroscopic Tool wiki!
 
 [Installing on Centos 7](https://github.com/simontorres/goodman/wiki/Centos-7-Installation): Instructions to install the goodman pipeline on a brand new Centos 7 installation.
 
-[Notes from Metting 2016-12-21](https://github.com/simontorres/goodman/wiki/Notes-from-meeting---2016.12.21): Meeting with the Observatory's Director in order to evaluate the progress and define new strategies and goals.
+[Notes from Meeting 2016-12-21](https://github.com/simontorres/goodman/wiki/Notes-from-meeting---2016.12.21): Meeting with the Observatory's Director in order to evaluate the progress and define new strategies and goals.
 
+[Notes from Meeting 2017-04-28](https://github.com/soar-telescope/goodman/wiki/Notes-From-Meeting-28-04-2017) General Evaluation and critical Planning.
