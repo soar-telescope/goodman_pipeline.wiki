@@ -13,7 +13,7 @@
 3. Before attempting a new installation make sure you have installed pip. In particular if you are using a brand new Ubuntu installation.
 
     ```shell
-    $ sudo apt-get install python-setuptools python-dev build-essential.
+    $ sudo apt-get install python-setuptools python-dev build-essential
     $ sudo easy_install pip
     # you will also need...
     $ sudo apt-get install python-gobject-dev
