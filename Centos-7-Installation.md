@@ -2,13 +2,17 @@
 
 **I'm assuming that python2.7 is already installed**
 
-1. Download the latest version code from [this site](https://github.com/simontorres/goodman/tree/master/dist). For instance the file [goodman-0.1.tar.gz](https://github.com/simontorres/goodman/blob/master/dist/goodman-0.1.tar.gz)
-
-2. Unpack it using:
+1. Clone the latest stable version of the pipeline from [GitHub](https://github.com/soar-telescope/goodman)
     ```shell
-    $ tar -xvf goodman-0.1.tar.gz
+    $ git clone https://github.com/soar-telescope/goodman.git
     ```
-   It will create a folder `goodman-0.1`
+
+2. Go to the folder and you will find several directories and files:
+    ```shell
+    $ ls
+    bin  dist  docs  goodman_ccd  goodman_spec  LICENSE  MANIFEST  OVERVIEW.md  README.md  requirements.txt  setup.py
+
+    ```
 
 3. If it is a brand new installation you will need to install pip and python devel
     ```shell
@@ -32,13 +36,13 @@
     $ yum install tkinter
     ```
 
-6. Now go to the folder `goodman-0.1` (in this example) and install the code
+6. Now that you have everything do this.
     ```shell
     python setup.py install
     ```
 7. This package include two tools: 
   1. `redccd` Does Standard CCD reduction 
-  2. `redspec` Does spectrocopic extraction and _interactive_ wavelength calibration
+  2. `redspec` Does spectrocopic extraction and wavelength calibration
     
 
 You can type from anywhere. `-h and --help` arguments are available in both.
