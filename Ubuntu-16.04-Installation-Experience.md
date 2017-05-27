@@ -2,13 +2,17 @@
 
 # Installing on Ubuntu 16.04
 
-1. Download the latest version code from [this site](https://github.com/simontorres/goodman/tree/master/dist). For instance the file [goodman-0.1.tar.gz](https://github.com/simontorres/goodman/blob/master/dist/goodman-0.1.tar.gz)
-
-2. Unpack it using:
+1. Clone the latest stable version of the pipeline from [GitHub](https://github.com/soar-telescope/goodman)
     ```shell
-    $ tar -xvf goodman-0.1.tar.gz
+    $ git clone https://github.com/soar-telescope/goodman.git
     ```
-   It will create a folder `goodman-0.1`
+
+2. Go to the folder and you will find several directories and files:
+    ```shell
+    $ ls
+    bin  dist  docs  goodman_ccd  goodman_spec  LICENSE  MANIFEST  OVERVIEW.md  README.md  requirements.txt  setup.py
+
+    ```
 
 3. Before attempting a new installation make sure you have installed pip. In particular if you are using a brand new Ubuntu installation.
 
@@ -23,12 +27,7 @@
     $ sudo apt-get install python-tk
     ```
 
-4. Go to the folder and you will find several directories and files:
-    ```shell
-    $ cd goodman-0.1
-    $ ls
-    bin  goodman_ccd  goodman_spec  OVERVIEW.md  PKG-INFO  README.md  requirements.txt  setup.py
-    ```
+
   
 5.  Install `requirements.txt`
     ```shell
