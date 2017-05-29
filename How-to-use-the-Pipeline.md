@@ -73,4 +73,59 @@ So, `--raw-path` is the directory where your data is located and if you don't pu
 
 # REDSPEC
 
+```shell
+    $ redspec -h
+    usage: redspec [-h] [-p <Source Path>] [-d <Destination Path>]
+                   [-s <Search Pattern>] [-m <Processing Mode>]
+                   [-r <Reference Lamp>] [-l <Lamp File>] [-o <Out Prefix>]
+                   [-R <Reference Dir>] [-i] [--debug] [--log-to-file]
+    
+    Extracts goodman spectra and does wavelength calibration.
+    
+    Supported Processing Modes are:
+        <0>: (Default) reads lamps taken at the begining or end of the night.
+        <1>: one or more lamps around science exposure.
+    
+    optional arguments:
+      -h, --help            show this help message and exit
+      -p <Source Path>, --data-path <Source Path>
+                            Path for location of raw data. Default <./>
+      -d <Destination Path>, --proc-path <Destination Path>
+                            Path for destination of processed data. Default <./>
+      -s <Search Pattern>, --search-pattern <Search Pattern>
+                            Pattern for matching the goodman's reduced data.
+      -m <Processing Mode>, --proc-mode <Processing Mode>
+                            Defines the mode of matching lamps to science targets.
+      -r <Reference Lamp>, --reference-lamp <Reference Lamp>
+                            Name of reference lamp file for mode 0. If not
+                            present, the first one in the list will be selected
+      -l <Lamp File>        Name of an ASCII file describing which science target
+                            uses which lamp. default <lamp.txt>
+      -o <Out Prefix>, --output-prefix <Out Prefix>
+                            Prefix to add to calibrated spectrum.
+      -R <Reference Dir>, --reference-files <Reference Dir>
+                            Directory of Reference files location
+      -i, --non-interactive
+                            Interactive wavelength solution. Enabled by default.
+      --debug               Debugging Mode
+      --log-to-file         Write log to a file
+```
+
+Again you can run it alone, i.e. without any arguments but most likely you will have to use `--search-pattern` because
+it will depend on the previous step.
+
+```shell
+    --data-path         ./
+    --proc-path         ./
+    --search-pattern    cfzsto
+    --proc-mode         0
+    --reference-lamp    (empty string)
+    --lamp-file         lamps.txt
+    --output-prefix     g
+    --reference-files   refdata
+    --interactive       False
+    --debug             False
+    --log-to-file       False
+```
+
 
