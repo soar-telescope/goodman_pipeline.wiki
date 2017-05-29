@@ -132,6 +132,8 @@ it will depend on the previous step.
 
 ## Preparing your folder
 
+    - [ ] What our folder can and/or cannot have? (data with different setups? data with different nights? etc)
+
 ## Run redccd
 
 ## Check if success
