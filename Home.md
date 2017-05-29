@@ -1,6 +1,8 @@
 Welcome to the Goodman Spectroscopic Tool wiki!
 
 ## Contents:
+[How to use the Pipeline](https://github.com/soar-telescope/goodman/wiki/How-to-use-the-Pipeline): Quick introduction on how the pipeline operates and how you can use it. (Interactive operation not covered)
+
 [Software Versioning](https://github.com/simontorres/goodman/wiki/Software-Versioning:-Proposal): Proposition on how to number versions of the pipeline.
 
 [Development Notes](https://github.com/simontorres/goodman/wiki/Development-Notes): Notes on how to create html documentation from docstrings including instalation of dependencies.
