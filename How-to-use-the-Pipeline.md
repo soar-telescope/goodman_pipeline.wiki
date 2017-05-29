@@ -136,6 +136,8 @@ it will depend on the previous step.
 
 ## Check if success
 
+    - [ ] Explain prefixes
+    - [ ] What are the expected output?
 
 ## 
 
