@@ -22,7 +22,7 @@ For help use the argument `-h` or `--help`.
     .
     $ redspec --help
 ```
-# REDCCD
+## REDCCD
 
 
 ```shell
@@ -71,7 +71,7 @@ You can simply run `redccd` alone and it will work with certain defaults.
 So, `--raw-path` is the directory where your data is located and if you don't put any `--red-path` it will try to use `$(--raw-path)/RED`
 
 
-# REDSPEC
+## REDSPEC
 
 ```shell
     $ redspec -h
@@ -127,5 +127,16 @@ it will depend on the previous step.
     --debug             False
     --log-to-file       False
 ```
+
+# Reducing your Data
+
+## Preparing your folder
+
+## Run redccd
+
+## Check if success
+
+
+## 
 
 
