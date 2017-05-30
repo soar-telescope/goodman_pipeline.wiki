@@ -189,10 +189,31 @@ So, how do I know if the execution of the pipeline was a success?. First of all 
     master_flat_Feige110_2100Custom_650nm_1.03_night.fits
     ```
     After a master flat is normalized the prefix `norm_` is added.
+* Science and other images. For science images and others (COMP for instance) the original name of the image is maintained plus a prefix in which every letter will represent a process
 
-    - [ ] Explain prefixes
-    - [ ] What are the expected output?
+    | Letter | Meaning |
+    |:------:|:-------|
+    | c | Cosmic Ray Rejection |
+    | f | Flat fielded |
+    | z | Bias corrected |
+    | s | Slit section trimmed |
+    | t | Initial trim section applied | 
+    | o | Overscan Correction |
 
-## 
+    For example:
+    ```python
+    # Spectroscopy
+    cfzsto_0281_HILT600_2100.fits
+    cfzsto_0285_comp_2100.fits
+    cfzsto_0296_CVSO166_400m2_gg455.fits
+    # Imaging 
+    cfzt_0191_SA98_618.fits 
+    cfzt_0197_SA98_618.fits
+    cfzt_0203_SA98_618.fits    
+    ```
+    
+
+## Run redspec
+
 
 
