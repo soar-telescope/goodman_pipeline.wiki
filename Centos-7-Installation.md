@@ -47,7 +47,7 @@
     ```
 7. This package include two tools: 
   1. `redccd` Does Standard CCD reduction 
-  2. `redspec` Does spectrocopic extraction and wavelength calibration
+  2. `redspec` Does spectroscopic extraction and wavelength calibration
     
 
 You can type from anywhere. `-h and --help` arguments are available in both.
