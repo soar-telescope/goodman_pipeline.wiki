@@ -215,5 +215,8 @@ So, how do I know if the execution of the pipeline was a success?. First of all 
 
 ## Run redspec
 
+(will complete this after I have reduced the number of bugs on `redccd`)
+
+`redccd` will add the prefix `g` to the filenames.
 
 
