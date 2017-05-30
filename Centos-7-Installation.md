@@ -2,6 +2,11 @@
 
 **I'm assuming that python2.7 is already installed**
 
+0. You might need to install `git` first. GIT is the Version Control Software that we are using to develop the Goodman Pipeline along with the GitHub.com site where all the code is permanently stored. Is free and can be accessed at all times.
+    ```shell
+    $ sudo yum install git
+    ```
+
 1. Clone the latest stable version of the pipeline from [GitHub](https://github.com/soar-telescope/goodman)
     ```shell
     $ git clone https://github.com/soar-telescope/goodman.git
