@@ -130,11 +130,42 @@ it will depend on the previous step.
 
 # Reducing your Data
 
+Since a _Pipeline_ or _Data Reduction Software_ can cover a limited number of scenarios it is absolutely necessary to do some preparation before. Our idea is to evolve this software in a way that can be used as a library to allow to reduce multiple instrument configurations and cases but for now, read on.
+
 ## Preparing your folder
 
-    - [ ] What our folder can and/or cannot have? (data with different setups? data with different nights? etc)
+I would recommend running the pipeline from the same directory where your data is but you can certainly run from anywhere using the appropriate keyword telling where to look for data. For `ccdred` however you can run it from a directory containing as many sub directories as you want. You can mix imaging with spectroscopy but not within a single sub directory. Regarding data you can have as many configurations as you want but is important not to mix ROIs CCD readout modes/speeds 
+
+### Data content for Imaging
+
+You need the following `OBSTYPE` data.
+   * BIAS (at least three, recommended 10 or more)
+   * Flats (at least three)
+   * Objects 
+
+Bias are absolutely necessary since there is no overscan region in Imaging. And (quite obviously) you need the flats and objects as well.
+
+It is possible to mix different Imaging configurations as well.
+
+**DO NOT MIX ROI NOR CCD READOUT MODES**
+
+### Data content for Spectroscopy
+
+For spectroscopy there is more variety. but the same principles apply. 
+
+The `OBSTYPE` needed for processing spectroscopic data are:
+
+* BIAS
+* FLAT with grating
+* FLAT without grating
+* OBJECT
+* COMP
+
+Again, you can mix (optical) instrument configurations but not ROI nor CCD readout.
 
 ## Run redccd
+
+You can simply run `redccd` and it should work fine with the defaults, it does most of the cases. If it doesn't check what variables you need to modify in order to get the best results. Most likely you will want to use `--saturation` to change the saturation level
 
 ## Check if success
 
