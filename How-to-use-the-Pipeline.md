@@ -165,9 +165,30 @@ Again, you can mix (optical) instrument configurations but not ROI nor CCD reado
 
 ## Run redccd
 
-You can simply run `redccd` and it should work fine with the defaults, it does most of the cases. If it doesn't check what variables you need to modify in order to get the best results. Most likely you will want to use `--saturation` to change the saturation level
+You can simply run `redccd` and it should work fine with the defaults, it does most of the cases. If it doesn't check what variables you need to modify in order to get the best results. Most likely you will want to use `--saturation` to change the saturation level `--cosmic` to activate _Cosmic Ray Rejection_ (uses LACosmic) and a very useful one, `--auto-clean` if you are running the pipeline a second time and there are files left in the destination folder. So here is one important point: **Your raw data folder can not be the same as the processed data folder** or in other words the processed data must go to a different folder.
 
-## Check if success
+## Check if successful
+
+So, how do I know if the execution of the pipeline was a success?. First of all the obvious way. If the program ended with no error is already a good sign. Then you should look into the reduced data folder, default is `[raw data path]/RED/` and look for certain files.
+* Master Bias `master_bias.fits` or `master_bias_N.fits` in case there are more than one. N is an integer that counts them.
+* Master Flats. There is a naming convention for master flats. Then they are easy to catch for reuse. All of them start with `master_flat` of course, for imaging and for spectroscopy.
+    ### Imaging flat naming convention
+    ```python
+    master_flat_name += '_' + flat_filter + dome_sky + '.fits'
+    ```
+    Here `master_flat_name = 'master_flat'`, `flat_filter` is the name of the filter used for imaging. `dome_sky` is either of three options. `'dome'` for domeflats taken before sunset, `'sky'` for domeflats taken between sunset and end of twilight and finally `'night'` for domeflats taken after afternoon twilight and before morning twilight.
+
+    ### Spectroscopy flat naming convention
+    ```python
+     master_flat_name += target_name + flat_grating + wavmode + filter2 + '_' + flat_slit + dome_sky + '.fits'
+    ```
+    Here `master_flat_name = 'master_flat'`, `target_name` is optional. Sets of flats taken in the afternoon or isolated in the night do not take the `target_name` value. `flat_grating` is the grating frequency. `wavmode` is the wavelength mode, a set of predefined angles for grating an camera in Goodman. `filter2` is the order blocking filter that usually resides in the second filter wheel. If there is no filter it will be set to empty string. `flat_slit` is the width of the slit in arcseconds with two decimal points. `dome_sky` is either of three options which depends on the time of the day at which the set of flats was taken. `'dome'` for before sunset, `'sky'` for flats taken between sunset and the end of the twilight and finally `'night'` for domeflats taken after the end of the twilight.
+    Examples:
+    ```python
+    master_flat_400m2_GG455_1.03_dome.fits
+    master_flat_Feige110_2100Custom_650nm_1.03_night.fits
+    ```
+    After a master flat is normalized the prefix `norm_` is added.
 
     - [ ] Explain prefixes
     - [ ] What are the expected output?
