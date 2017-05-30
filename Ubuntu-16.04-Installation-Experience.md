@@ -2,6 +2,11 @@
 
 # Installing on Ubuntu 16.04
 
+0. You might need to install `git` first. GIT is the Version Control Software that we are using to develop the Goodman Pipeline along with the GitHub.com site where all the code is permanently stored. Is free and can be accessed at all times.
+    ```shell
+    $ sudo apt-get install git
+    ```
+    
 1. Clone the latest stable version of the pipeline from [GitHub](https://github.com/soar-telescope/goodman)
     ```shell
     $ git clone https://github.com/soar-telescope/goodman.git
