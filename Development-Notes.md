@@ -290,7 +290,7 @@ Markdown.
     $ git commit -m "updating html documentation"
     $ git push
     ```
-    Then you can see the page in https://simontorres.github.io/goodman/
+    Then you can see the page in [https://soar-telescope.github.io/goodman/](https://soar-telescope.github.io/goodman/)
 
 
 But you can also convert your Markdown README to .rst using `pandoc`.
