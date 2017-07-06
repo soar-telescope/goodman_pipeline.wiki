@@ -30,6 +30,8 @@
     $ sudo apt-get install python-gi-cairo
     $ sudo apt-get install libgtk-3-dev
     $ sudo apt-get install python-tk
+    # this section needs to be reviewed
+    $ sudo apt-get install python-qt4
     ```
 
 
