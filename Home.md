@@ -1,4 +1,8 @@
-Welcome to the Goodman Spectroscopic Tool wiki!
+# This information might be outdated
+For latest documentation see https://goodman.readthedocs.io/en/latest/
+
+
+# Welcome to the Goodman Spectroscopic Tool wiki!
 
 ## Contents:
 [How to use the Pipeline](https://github.com/soar-telescope/goodman/wiki/How-to-use-the-Pipeline): Quick introduction on how the pipeline operates and how you can use it. (Interactive operation not covered)
